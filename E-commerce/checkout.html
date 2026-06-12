@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>🛒 E-Commerce Store</h2>
+</nav>
+
+<div class="form-container">
+
+<div class="form-box">
+
+<h1>Checkout</h1>
+
+<form id="checkoutForm">
+
+<input type="text"
+id="customerName"
+placeholder="Enter Your Name"
+required>
+
+<input type="text"
+id="address"
+placeholder="Enter Address"
+required>
+
+<input type="text"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<select id="payment" required>
+
+<option value="">Select Payment</option>
+
+<option>Cash On Delivery</option>
+
+<option>UPI</option>
+
+<option>Credit Card</option>
+
+<option>Debit Card</option>
+
+</select>
+
+<button type="submit">
+
+Place Order
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="checkout.js"></script>
+
+</body>
+</html>
